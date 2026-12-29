@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recharts keyboard focus reproduction</title>
+    <style>
+      body {
+        margin: 18px;
+        color: #303040;
+        font: 15px system-ui;
+      }
+      button {
+        margin: 16px 0;
+        padding: 8px 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <p>
+      Move the pointer away. Press Tab, Right, Tab, Right in quick succession.
+      Watch both charts for one second.
+    </p>
+    <main id="root"></main>
+    <script type="module" src="/app.jsx"></script>
+  </body>
+</html>
