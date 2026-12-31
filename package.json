@@ -1,0 +1,20 @@
+{
+  "name": "brush-mouse-buttons",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-is": "18.3.1",
+    "recharts": "3.11.3"
+  },
+  "devDependencies": {
+    "vite": "6.4.6"
+  }
+}
